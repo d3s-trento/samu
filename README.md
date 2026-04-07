@@ -2,7 +2,7 @@
 
 ## Overview
 
-SAMU is a framework for building time-slotted and time-synchronized communication protocols. By handling all scheduling operations autonomously, it allows the programmer to focus on protocol logic rather than the intricacies of the hardware and the RF medium.
+SAMU, forked from [contiki-uwb](https://github.com/d3s-trento/contiki-uwb), is a framework for building time-slotted and time-synchronized communication protocols. By handling all scheduling operations autonomously, it allows the programmer to focus on protocol logic rather than the intricacies of the hardware and the RF medium.
 
 ### Concurrent transmissions, and more
 
@@ -21,8 +21,7 @@ Although the current implementation targets the Qorvo DW1000 radio on the EVB100
 
 ### Contiki for UWB radios
 
-SAMU is implemented for the EVB1000 platform atop our UWB port of Contiki OS.
-You can find more information on the [main branch](https://github.com/d3s-trento/contiki-uwb/tree/master) of this repository.
+SAMU is implemented atop [contiki-uwb](https://github.com/d3s-trento/contiki-uwb), a UWB port of Contiki OS for the EVB1000 platform.
 
 ## Code Structure
 
@@ -77,7 +76,7 @@ This repository includes the implementations of popular CTX protocols.
 
 * [Crystal](https://dl.acm.org/doi/10.1145/2994551.2994558), a fast and reliable data collection protocol based on Glossy ([systems/crystal-app/](./systems/crystal-app), exploits the Glossy and Crystal modules of SAMU)
 * [Weaver](https://dl.acm.org/doi/10.1145/3384419.3430715), a next generation data collection protocol based on concurrent transmissions ([systems/weaver/](./systems/weaver), with optional Flick integration) [video](http://disi.unitn.it/~picco/papers/sensys20_weaver.mp4)
-* You can find more informations and examples on [Flick](https://dl.acm.org/doi/10.1145/3583120.3586967), a primitive for fast network-wide decisions, in a [dedicated branch](https://github.com/d3s-trento/contiki-uwb/tree/flick)
+* You can find more informations on Flick [here](https://dl.acm.org/doi/10.1145/3583120.3586967)
 
 To compile one of the applications above, first apply the correct compilation options specified below. Then, follow the general instructions on the [main branch](https://github.com/d3s-trento/contiki-uwb/tree/master) for building and flashing your program.
 
@@ -193,9 +192,7 @@ See [systems](./systems) for fully-fledged implementations.
 ```
 
 - SAMU is based on many of the principles of TSM, but introduces action APIs, dynamic action duration (with "slivers"), deep sleep support, and more.
-```
-...
-```
+
 
 ## Disclaimer
 Although we tested the code extensively, it is considered a research prototype that likely contains bugs. We take no responsibility for and give no warranties in respect of using this code.
